@@ -1,0 +1,21 @@
+.sales{
+    position: relative;
+
+    >button{
+        position: absolute;
+        top: -60px;
+        right: 0;
+    }
+    
+    .MuiPaper-root {
+        padding: 20px;
+    }
+}
+
+@media only screen and (max-width: 500px) {
+    .sales{    
+        >button{
+            display: none;
+        }
+    }
+}

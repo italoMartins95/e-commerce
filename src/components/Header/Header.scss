@@ -1,0 +1,149 @@
+@import '../../assets/styles/variables.scss';
+
+.header{
+    position: fixed;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    width: calc(100% - 60px);
+    height: 3.4rem;
+
+    background-color: $primary-color;
+    transition: transform 0.4s ease-in-out;
+
+    padding: 0 30px;
+    opacity: 1;
+    z-index: 10;
+
+    .nav{
+        display: flex;
+        gap: 2rem;
+
+        list-style: none;
+
+        color: white;
+
+        li{
+            cursor: pointer;
+        }
+    }
+
+    .accessIcons{
+        display: flex;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .iconsButton{
+        position: relative;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        
+        width: 1.5rem;
+        height: 1.5rem;
+
+        border-radius: 0.12rem;
+
+        color: white;
+
+        cursor: pointer;
+
+        svg{
+            width: 100%;
+            height: 100%;
+        }
+
+        &.hamburguer{
+            display: none;
+        }
+
+        .countItens{
+            position: absolute;
+            top: -30%;
+            right: -40%;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+
+            width: 16px;
+            height: 16px;
+
+            background-color: white;
+            color: #505050;
+    
+            border-radius: 50%;
+            border: 2px solid #505050;
+            font-size: 14px;
+
+            &.more10itens{
+                font-size: 12px;
+            }
+        }
+    }
+
+    &.relative{
+        position: relative;
+    }
+    
+    &.hidden {
+        transform: translateY(-100%);
+        opacity: 0.6;
+    }
+      
+    &.visible {
+        transform: translateY(0);
+    }
+}
+
+@media only screen and (max-width: 499px) {
+    .header{
+        width: calc(100% - 32px);
+        padding: 0 16px;
+
+        .nav{
+
+            display: none;
+
+            &.visible{
+                position: fixed;
+                top: 3.4rem;
+                left: 0;
+    
+                display: flex;
+                flex-direction: column;
+                gap: 0;
+    
+                width: 100%;
+                height: 100vh;
+
+                animation: $down-slide-animation;
+    
+                li{
+                    display: flex;
+                    align-items: center;
+                    
+                    height: 3rem;
+                    
+                    padding: 0 18px;
+                    background-color: $primary-color;
+                    z-index: 1;
+    
+                    &.last{
+                        border-radius: 0 0 10px 10px;
+                    }
+                }
+            }
+        }
+
+        .iconsButton{
+            &.hamburguer{
+                display: flex;
+            }
+        }
+    }    
+}

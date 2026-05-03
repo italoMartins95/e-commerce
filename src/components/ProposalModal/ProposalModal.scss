@@ -1,0 +1,218 @@
+@import '../../assets/styles/variables.scss';
+
+.proposal-modal{
+    position: fixed;
+    top: 0;
+    right: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    width: 100%;
+    height: 100%;
+
+    background-color: $backgroun-modal;
+    z-index: 10;
+
+    overflow: hidden;
+
+    .content-modal{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        width: 100%;
+        height: 100%;
+        
+        padding: 50px 0;
+        overflow-y: scroll;
+
+        .proposal{
+            position: relative;
+
+            width: 1000px;
+            height: 1526px;
+    
+            background-color: white;
+            border-radius: 2px;
+
+            padding: 20px 40px;
+
+            animation: $down-slide-animation;
+
+            .actions{
+                position: absolute;
+                left: -50px;
+
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 6px;
+
+                svg{
+                    width: 20px;
+                    height: 20px;
+
+                    background-color: white;
+                    border-radius: 50%;
+
+                    padding: 10px;
+
+                    cursor: pointer;
+
+                    &.close{
+                        background-color: $cancel-color;
+                        color: white;
+                    }
+                }
+            }
+
+            p{
+                text-align: justify;
+            }
+            
+            .header-proporsal{
+                position: relative;
+    
+                display: flex;
+                align-items: center;
+    
+                height: 150px;
+    
+                .close{
+                    position: absolute;
+                    top: 20px;
+                    right: -30px;
+    
+                    cursor: pointer;
+                }
+    
+                .identification{
+                    position: absolute;
+                    right: 0px;
+    
+                    display: flex;
+                    flex-direction: column;
+    
+                    font-weight: bold;
+                }
+            }
+
+            .sub-header-proposal{
+                display: flex;
+                justify-content: space-between;
+    
+                margin-top: 20px;
+    
+                .client, .date{
+                    display: flex;
+                    flex-direction: column;
+                    gap: 6px;
+    
+                    .title{
+                        font-weight: bold;
+                    }
+                }
+            }
+
+            .body-proposal{
+                height: 680px;
+
+                padding: 20px 0;
+    
+                table{
+                    width: 100%;
+                    margin-top: 30px;
+    
+                    border-collapse: collapse;
+                    
+                    th{
+                        height: 30px;
+                        
+                        background-color: $primary-color;
+                        color: white;
+                        
+                        font-weight: 500;
+                    }
+
+                    td{
+                        height: 90px;
+                        padding: 4px;
+                        border: 1px solid #45454540;
+
+                        &.center{
+                            text-align: center;
+                        }
+
+                        &.description{
+                            width: 260px;
+                        }
+                    }
+    
+                    .image-product{
+                        display: flex;
+                        justify-content: center;
+
+                        .image-product-content{
+                            width: 80px;
+                            height: 80px;
+
+                            background-color: #00000052;
+                            border-radius: 6px;
+
+                            img{
+                                width: 100%;
+                                height: 100%;
+
+                                object-fit: contain;
+                            }
+                        }
+                    }                                             
+                }
+    
+                hr{
+                    margin-top: 10px;
+                }
+    
+                .totalAmount{
+                    display: flex;
+                    justify-content: flex-end;
+                    
+                    margin-top: 8px;
+    
+                    font-weight: bold;
+                }
+            }
+
+            .footer-proposal{     
+                p{
+                    text-align: justify;
+                    margin-top: 10px;
+                }
+
+                .field{
+                    margin: 4px 0;
+                    
+                    .title{
+                        font-weight: bold;
+                    }
+    
+                    &.peyment{
+                        margin-bottom: 70px;
+                    }
+                }               
+    
+                hr{
+                    margin: 10px 0;
+                }
+    
+                .address{
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                }
+            }
+        }
+    }    
+}

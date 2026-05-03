@@ -1,0 +1,47 @@
+@import '../../assets/styles/variables.scss';
+
+.product{
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+
+    width: 220px;
+
+    background: #FFFFFF;
+    box-shadow: $default-shadown;
+    border-radius: 6px;
+
+    padding: 20px;
+    margin-bottom: 20px;
+
+    overflow: hidden;
+    cursor: pointer;
+
+    img{
+        width: 100%;
+    }
+}
+
+@media only screen and (max-width: 1024px) {
+    .product{
+        width: 180px;
+    }
+}
+
+@media only screen and (max-width: 500px) {
+    .product{
+        flex-direction: row;
+        width: 100% !important;
+        height: 90px !important;
+
+        margin-bottom: 0 !important;
+
+        img{
+            width: 40% !important;
+            height: 100% !important;
+        }
+    }
+}

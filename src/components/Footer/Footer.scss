@@ -1,0 +1,162 @@
+@import '../../assets/styles/variables.scss';
+
+.footer{
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    
+    background-color: $primary-color;
+    color: white;
+
+    .content{
+        display: grid;      
+        grid-template-columns: 20% 40% 40%;
+
+        padding: 20px 40px;
+
+        .logo{
+            width: 250px;
+            height: 250px;
+        }
+
+        .contact{
+            h1{
+                font-size: 2rem;
+                font-weight: 600;
+                margin-bottom: 20px;
+            }
+
+            p{
+                display: flex;
+                align-items: center;
+                gap: 4px;
+            
+                margin-bottom: 8px;
+
+                svg{
+                    font-size: 1rem;
+                }
+
+                &.socialMedia{
+                    gap: 20px;
+
+                    svg{
+                        font-size: 2rem;
+                        cursor: pointer;
+                    }
+                }
+            }            
+        }
+
+        .address{
+            display: flex;
+            justify-content: flex-end;
+
+            div{
+                width: 400px;
+                height: 500px;
+
+                img{
+                    width: 100%;
+                    height: 100%;
+    
+                    object-fit: cover;
+                }
+            }           
+        }
+    }
+
+    .copyright{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        width: 100%;
+        height: 50px;
+
+        background-color: #0000003d;
+
+        svg{
+            margin-right: 4px;
+        }
+
+        .react-icon{
+            position: absolute;
+            right: 20px;
+
+            display: flex;
+            align-items: center;
+
+            color: #61DBFB;
+
+            svg {
+                font-size: 36px;
+                margin: 0;
+            }
+        }
+    }
+}
+
+@media only screen and (max-width: 768px) {
+    .content{
+        grid-template-columns: 50% 50% !important;
+        grid-template-rows: 30% 70%;
+
+        .logo{
+            grid-row-end: 1;
+
+            width: 100% !important;
+            height: 150px !important;
+        }
+
+        .contact{
+            grid-row-end: 2;
+        }
+
+        .address{
+            grid-row-end: 2;
+        }
+    }
+}
+
+@media only screen and (max-width: 500px) {
+    .content{
+        grid-template-columns: 100% !important;
+        padding: 20px !important;
+
+        font-size: 14px !important;
+
+        .contact{
+            h1{
+                font-size: 1.6rem !important;
+                margin-bottom: 6px !important;
+            }
+
+            p{
+                margin-bottom: 6px !important;
+            }
+        }
+        .address{
+            grid-row-end: 3 !important;
+            height: 300px !important;
+            margin-bottom: 20px;
+            
+            div{
+                width: 100% !important;
+                height: 300px !important;
+            }
+        }
+    }
+
+    .copyright{
+        font-size: 14px !important;
+        height: 40px !important;
+
+        .react-icon{
+           span{
+            display: none;
+           }
+        }
+    }
+}

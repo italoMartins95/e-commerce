@@ -1,0 +1,78 @@
+$primary-color: #505050;
+$secondary-color: #d9d9d9;
+$disabled-color: #e1e1e1;
+$cancel-color: #d22e2e;
+$success-color: #228b22;
+$important-color: #ffb335;
+$backgroun-modal: #000000a1;
+
+$title-md: 3rem;
+$title-sm: 1.7rem;
+$paragraph-md: 1.4rem;
+$paragraph-sm: 1rem;
+
+$span-md: 1.2rem;
+$span-sm: 1.1rem;
+
+$default-shadown: 0px 4px 17px rgba(0, 0, 0, 0.25);
+
+$left-slide-animation: leftSlide 0.4s ease-out;
+$softRight-slide-animation: softRightSlide 0.4s ease-out;
+$down-slide-animation: downSlide 0.4s ease-out;
+$loading-message-snackbar: loadingSnackBarMessage 2.5s linear;
+
+@keyframes leftSlide {
+    from {
+      opacity: 0;
+      transform: translateX(100%);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+}
+
+@keyframes rightSlide {
+  from {
+    opacity: 0;
+    transform: translateX(-100%);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes softRightSlide {
+  from {
+    opacity: 0;
+    transform: translateX(-10%);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes downSlide {
+  from {
+    opacity: 0;
+    transform: translateY(-100%);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes loadingSnackBarMessage {
+  0% {
+      width: 100%;
+  }
+  50% {
+      width: 50%;
+  }
+  100% {
+      width: 1%;
+  }
+}

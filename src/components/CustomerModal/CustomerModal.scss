@@ -1,0 +1,184 @@
+@import '../../assets/styles/variables.scss';
+
+.clientRegister{
+    position: fixed;
+    top: 0;
+    right: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    width: 100%;
+    height: 100%;
+
+    background-color: $backgroun-modal;
+    color: $primary-color;
+    z-index: 10;
+
+    overflow: hidden;
+
+    .contentRegister{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        width: 100%;
+        height: 100%;
+        
+        padding: 50px 0;
+        overflow-y: scroll;
+
+        .formRegister{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+    
+            width: 900px;
+    
+            background-color: white;
+            border-radius: 8px;
+    
+            padding: 24px;
+    
+            animation: $down-slide-animation;
+    
+            .row{
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                gap: 40px;
+    
+                width: 100%;
+    
+                border: none;
+    
+                .inputContent{
+                    width: 100%;
+
+                    background-color: transparent;
+
+                    .contentAddressInput{
+                        display: flex;
+                        align-items: center;
+                        justify-content: space-between;
+                        gap: 14px;
+
+                        .input{
+                            width: -webkit-fill-available;
+                        }
+
+                        svg{
+                            width: 30px;
+                            height: 30px;
+
+                            cursor: pointer;
+                        }
+                    }
+
+                    .dataInvalid{
+                        color: $cancel-color;
+                    }
+
+                    &.fit{
+                        width: fit-content;
+                    }
+                }
+
+                &.-header{
+                    h1{
+                        font-size: $paragraph-md;
+                        font-weight: 600;
+                    }
+        
+                    svg{
+                        font-size: 24px;
+                        
+                        cursor: pointer;
+                    }
+                }
+
+                &.buttons{
+                    justify-content: center;
+                    gap: 50px;
+
+                    margin: 30px 0;
+                }
+
+                .search-button{
+                    font-size: 30px;
+                    cursor: pointer;
+                }
+
+                &.start{
+                    justify-content: flex-start;
+                    align-items: center;
+                    gap: 10px;
+                }
+            }
+        }
+    }  
+}
+
+@media only screen and (max-width: 768px) {
+    .formRegister{
+        width: 600px !important;
+
+        .row{
+            gap: 20px !important;
+
+            &.-header{
+                h1{
+                    font-size: $span-md !important;
+                }
+            }
+
+            &.map{
+                .input{
+                    width: calc(100% - 20px) !important;
+                }
+            }
+
+            &.buttons{
+                margin: 10px 0 !important;
+            }
+        }
+    }
+}
+
+@media only screen and (max-width: 500px) {
+    .contentRegister{    
+        .formRegister{
+            gap: 20px !important;
+
+            width: calc(92% - 40px) !important;
+    
+            .row{
+                flex-direction: column !important;
+                gap: 20px !important;
+
+                .fit{
+                    width: 100% !important;
+                }
+    
+                &.-header{
+                    flex-direction: row !important;
+    
+                    h1{
+                        font-size: 1rem !important;
+                    }
+                }
+    
+                &.start{
+                    flex-direction: row !important;
+                }
+    
+                &.buttons{
+                    flex-direction: row !important;
+                }
+            }
+        }
+    }
+}

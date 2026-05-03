@@ -1,0 +1,13 @@
+.products-adm{
+    position: relative;
+
+    >button{
+        position: absolute;
+        top: -60px;
+        right: 0;
+    }
+    
+    .MuiPaper-root {
+        padding: 20px;
+    }
+}

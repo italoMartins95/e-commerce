@@ -1,0 +1,157 @@
+@import '../../assets//styles/variables.scss';
+
+.step{
+    display: flex;
+    align-items: center;
+
+    width: 100%;
+
+    .stepIcon{
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+
+        width: 50%;
+
+        span{
+            position: relative;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            width: 4rem;
+            height: 4rem;
+    
+            background-color: $primary-color;
+            color: white;
+            border-radius: 50%;
+
+            transform: translateX(50%);
+
+            svg{
+                font-size: 2rem;
+            }
+        }  
+        
+        &.reverse{
+            flex-direction: row-reverse;
+
+            span{
+                transform: translateX(-50%);
+            }
+        }
+    }
+
+    .stepDescription{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        width: 50%;
+
+        p{
+            width: 400px;
+
+            padding: 30px 20px;
+        
+            font-size: $span-md;
+    
+            color: $primary-color;
+            box-shadow: $default-shadown;
+            border-radius: 6px;
+
+            transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+        }       
+    }
+
+    &.reverse{
+        flex-direction: row-reverse;
+    }
+}
+
+@media only screen and (max-width: 1024px) {
+    .stepDescription{
+        p{
+            width: 300px !important;
+
+            font-size: $span-sm !important;
+        }
+    }
+}
+
+@media only screen and (max-width: 768px) {
+    .step{
+        .stepDescription{
+            justify-content: flex-end !important;
+    
+            width: calc(50% - 30px) !important;
+            padding-left: 0 !important;
+            padding-right: 30px !important;
+    
+            p{
+                width: 250px !important;
+    
+                font-size: $paragraph-sm !important;
+                padding: 20px !important;
+            }
+        }
+
+        &.reverse{
+            .stepDescription{
+                justify-content: flex-start !important;
+                padding-left: 30px !important;
+                padding-right: 0 !important;
+            }
+        }
+    }  
+}
+
+@media only screen and (max-width: 426px) {
+    .step{
+        .stepIcon{
+            justify-content: center !important;
+
+            width: 24% !important;
+
+            span{
+                transform: translateX(0);
+            }
+        }
+
+        .stepDescription{
+            justify-content: center !important;
+            width: 76% !important;
+            padding: 0 !important;
+        }
+        
+        &.reverse{
+            flex-direction: row !important;
+
+            .stepIcon{
+                width: 24% !important;
+
+                span{
+                    transform: translateX(0);
+                }
+            }
+
+            .stepDescription{
+                justify-content: center !important;
+                width: 76% !important;
+                padding: 0 !important;
+            }
+        }
+    }
+}
+
+@media only screen and (max-width: 376px) {
+    .step {
+        .stepDescription{
+            p{
+                width: 210px !important;
+                font-size: 14px !important;
+            }
+        }
+    }
+}

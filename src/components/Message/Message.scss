@@ -1,0 +1,82 @@
+@import '../../assets/styles/variables.scss';
+
+.message{
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    min-width: 290px;
+    height: 40px;
+    
+    background-color: white;
+    box-shadow: $default-shadown;
+
+    animation: $left-slide-animation;
+    padding: 16px;
+    border-radius: 4px;
+
+    .contentMessage{
+        display: flex;
+        align-items: center;
+        gap: 10px;
+
+        .icon{
+            font-size: 20px;
+        }
+    }   
+
+    .close{
+        font-size: 20px;
+        cursor: pointer;
+        margin-left: 10px;
+    }
+
+    .loading{
+        position: absolute;
+        bottom: 0;
+        right: 0;
+
+        height: 4px;
+
+        border-radius: 10px;
+
+        animation: $loading-message-snackbar;
+    }
+
+    &.error{
+       background-color: #dc5959;
+       color: white;
+
+       .loading{
+        background-color: white;
+       }
+    }
+
+    &.important{
+        background-color: $important-color;
+        color: white;
+ 
+        .loading{
+         background-color: white;
+        }
+    } 
+
+    &.success{
+        background-color: #509950;
+        color: white;
+
+        .loading{
+            background-color: white;
+        }
+    }
+
+    &.normal{
+        color: $primary-color;
+
+        .loading{
+            background-color: $primary-color;
+        }
+    }
+}
